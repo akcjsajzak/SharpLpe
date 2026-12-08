@@ -1,0 +1,964 @@
+[
+  {
+    "cve": "CVE-2011-2005",
+    "title": "AFD.sys LPE",
+    "kbs": [
+      "2592799"
+    ],
+    "os": [
+      "win7",
+      "srv2008"
+    ],
+    "severity": "High",
+    "technique": "AFD.sys LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2013-3660",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "2850851"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "srv2008",
+      "srv2012"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2014-4113",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "3000061"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "srv2008",
+      "srv2012"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2015-1701",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "3057191"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "srv2008",
+      "srv2012"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2016-0099",
+    "title": "Secondary Logon LPE",
+    "kbs": [
+      "3143141"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "srv2008",
+      "srv2012"
+    ],
+    "severity": "High",
+    "technique": "Secondary Logon LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2016-3225",
+    "title": "SMB Reflection LPE",
+    "kbs": [
+      "3161561",
+      "3164038"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012"
+    ],
+    "severity": "High",
+    "technique": "SMB reflection LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2016-3371",
+    "title": "Windows Kernel ACL LPE",
+    "kbs": [
+      "3192892"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "Medium",
+    "technique": "Windows Kernel ACL",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2016-7255",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "3200970"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2017-0101",
+    "title": "Transaction Manager LPE",
+    "kbs": [
+      "4012215"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Transaction Manager LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2017-0213",
+    "title": "COM Aggregate Marshaler LPE",
+    "kbs": [
+      "4016871",
+      "4019473"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "COM type confusion LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-0824",
+    "title": "COM Deserialization LPE",
+    "kbs": [
+      "4103721",
+      "4103727"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "COM deserialization LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-8120",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4103713",
+      "4103718"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-8440",
+    "title": "ALPC LPE",
+    "kbs": [
+      "4457128",
+      "4457138"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "ALPC LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-8453",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4462919",
+      "4462918"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-8589",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4467702"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2018-8639",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4471318",
+      "4471324"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2019-0803",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4493470",
+      "4493464"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2019-0836",
+    "title": "AppX Deployment LPE",
+    "kbs": [
+      "4493470",
+      "4493464"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "AppX deployment LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2019-0841",
+    "title": "AppXSVC DACL LPE",
+    "kbs": [
+      "4493464",
+      "4493470"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "AppXSVC hard link LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2019-1064",
+    "title": "AppX Deployment LPE",
+    "kbs": [
+      "4503327",
+      "4503286"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "AppX deployment LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2020-0787",
+    "title": "BITS LPE",
+    "kbs": [
+      "4540673",
+      "4538461"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "BITS arbitrary file move",
+    "mitre": "T1574"
+  },
+  {
+    "cve": "CVE-2020-0796",
+    "title": "SMBGhost",
+    "kbs": [
+      "4551762"
+    ],
+    "os": [
+      "win10",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "SMBv3 compression LPE/RCE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2020-1054",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4549951",
+      "4549949"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2020-17087",
+    "title": "cng.sys LPE",
+    "kbs": [
+      "4586786"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "cng.sys LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-1732",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "4601319",
+      "4601345"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-33739",
+    "title": "DWM LPE",
+    "kbs": [
+      "5003637"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "DWM LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-34527",
+    "title": "PrintNightmare",
+    "kbs": [
+      "5004945",
+      "5004954"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "Print Spooler LPE/RCE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-36934",
+    "title": "HiveNightmare",
+    "kbs": [
+      "5005357",
+      "5005033"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "SAM ACL misconfiguration",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-41345",
+    "title": "Storage Spaces Controller LPE",
+    "kbs": [
+      "5006667",
+      "5006670"
+    ],
+    "os": [
+      "win10",
+      "srv2016",
+      "srv2019"
+    ],
+    "severity": "High",
+    "technique": "Storage Spaces Controller LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-41379",
+    "title": "Windows Installer LPE",
+    "kbs": [
+      "5007215",
+      "5007205"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Windows Installer LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-42278",
+    "title": "sAMAccountName AD LPE",
+    "kbs": [
+      "5008602",
+      "5008383"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "sAMAccountName AD LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2021-42287",
+    "title": "sAMAccountName AD LPE",
+    "kbs": [
+      "5008602",
+      "5008383"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "sAMAccountName AD LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-21882",
+    "title": "Win32k Elevation",
+    "kbs": [
+      "5009543",
+      "5009566"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Win32k elevation",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-21999",
+    "title": "SpoolFool",
+    "kbs": [
+      "5010342",
+      "5010386"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Print Spooler LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-22718",
+    "title": "SpoolFool (Spooler)",
+    "kbs": [
+      "5010342",
+      "5010386"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Print Spooler LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-24521",
+    "title": "CLFS LPE",
+    "kbs": [
+      "5012599",
+      "5012592"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "CLFS LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-26904",
+    "title": "User Profile Service LPE",
+    "kbs": [
+      "5015807",
+      "5015814"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "User Profile Service LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-26923",
+    "title": "Certifried",
+    "kbs": [
+      "5013942",
+      "5013945"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "ADCS LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2022-37969",
+    "title": "CLFS LPE",
+    "kbs": [
+      "5017308",
+      "5017328"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "CLFS LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-21674",
+    "title": "ALPC LPE",
+    "kbs": [
+      "5022282",
+      "5022303"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "ALPC LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-21746",
+    "title": "LocalPotato",
+    "kbs": [
+      "5022282",
+      "5022303"
+    ],
+    "os": [
+      "win7",
+      "win8",
+      "win10",
+      "win11",
+      "srv2008",
+      "srv2012",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "NTLM LocalPotato LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-23376",
+    "title": "CLFS LPE",
+    "kbs": [
+      "5022834",
+      "5022845"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "CLFS LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-28252",
+    "title": "CLFS LPE",
+    "kbs": [
+      "5025221",
+      "5025224"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "CLFS LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-29360",
+    "title": "TpmTool",
+    "kbs": [
+      "5027215",
+      "5027231"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "TPM driver LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-36802",
+    "title": "Streaming Service Proxy LPE",
+    "kbs": [
+      "5030211"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Streaming Service Proxy LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-36874",
+    "title": "Windows Error Reporting LPE",
+    "kbs": [
+      "5028166",
+      "5028185"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Windows Error Reporting LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2023-38146",
+    "title": "ThemeBleed",
+    "kbs": [
+      "5030211"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Windows Themes DLL hijack LPE",
+    "mitre": "T1574"
+  },
+  {
+    "cve": "CVE-2024-21338",
+    "title": "AppLocker driver LPE",
+    "kbs": [
+      "5034765",
+      "5034763"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "AppLocker driver TOCTOU LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2024-21433",
+    "title": "Print Spooler LPE",
+    "kbs": [
+      "5035853",
+      "5035845"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Print Spooler LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2024-26169",
+    "title": "Windows Error Reporting LPE",
+    "kbs": [
+      "5035853",
+      "5035845"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Windows Error Reporting LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2024-26234",
+    "title": "Proxy Driver Spoofing LPE",
+    "kbs": [
+      "5036892",
+      "5036893"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Proxy driver spoofing LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2024-30088",
+    "title": "Windows Kernel LPE",
+    "kbs": [
+      "5039211",
+      "5039212"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2016",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Windows Kernel LPE",
+    "mitre": "T1068"
+  },
+  {
+    "cve": "CVE-2024-35250",
+    "title": "Kernel Streaming Driver LPE",
+    "kbs": [
+      "5039211",
+      "5039212"
+    ],
+    "os": [
+      "win10",
+      "win11",
+      "srv2019",
+      "srv2022"
+    ],
+    "severity": "High",
+    "technique": "Kernel Streaming driver LPE",
+    "mitre": "T1068"
+  }
+]

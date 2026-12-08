@@ -1,0 +1,17 @@
+# Build artifacts (the compiled binary is published as a release asset)
+SharpLpe/SharpLpe.exe
+*.exe
+SharpLpe/bin/
+SharpLpe/obj/
+
+# Large / generated VM artifacts
+*.iso
+*.img
+vm/.build_extract/
+
+# Scan output
+vm/results/
+
+# OS / editor
+.DS_Store
+*.swp
